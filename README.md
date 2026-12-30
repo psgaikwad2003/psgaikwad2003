@@ -57,7 +57,7 @@ observability : CloudWatch · Prometheus · Grafana · ELK Stack · Trivy
 
 <img src="https://raw.githubusercontent.com/psgaikwad2003/psgaikwad2003/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D Contribution Graph"/>
 
-<sub>⚙️ Auto-updated daily via GitHub Actions</sub>
+<sub>⚙️ Rolling 1-year window · Auto-synced daily (IST) with summary cards via GitHub Actions</sub>
 
 </div>
 
@@ -223,9 +223,11 @@ flowchart LR
 <img src="https://raw.githubusercontent.com/psgaikwad2003/psgaikwad2003/main/profile-summary-card-output/radical/3-stats.svg" height="165" alt="GitHub Stats"/>
 <img src="https://raw.githubusercontent.com/psgaikwad2003/psgaikwad2003/main/profile-summary-card-output/radical/1-repos-per-language.svg" height="165" alt="Top Languages"/>
 
-<img src="https://streak-stats.demolab.com/?user=psgaikwad2003&amp;theme=radical&amp;hide_border=true&amp;background=0d1117&amp;ring=00F5A0&amp;fire=00C9FF&amp;currStreakLabel=00F5A0" width="65%" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com/?user=psgaikwad2003&amp;theme=radical&amp;hide_border=true&amp;background=141321&amp;ring=00F5A0&amp;fire=00C9FF&amp;currStreakLabel=00F5A0" width="65%" alt="GitHub Streak"/>
 
 <img src="https://raw.githubusercontent.com/psgaikwad2003/psgaikwad2003/main/profile-summary-card-output/radical/0-profile-details.svg" width="95%" alt="Profile Activity & Summary"/>
+
+<sub>📊 All-time stats (since Feb 2024) · Summary cards sync daily in the same workflow run as the 3D graph</sub>
 
 </div>
 
